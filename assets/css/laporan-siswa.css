@@ -1,0 +1,107 @@
+.status-hadir {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.status-absen {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.status-izin {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.status-sakit {
+    color: #fd7e14;
+    font-weight: bold;
+}
+
+.status-telat {
+    color: #6f42c1;
+    font-weight: bold;
+}
+
+.persentase-tinggi {
+    color: #28a745;
+}
+
+.persentase-sedang {
+    color: #ffc107;
+}
+
+.persentase-rendah {
+    color: #dc3545;
+}
+
+.detail-kehadiran {
+    display: none;
+    background: #f8f9fa;
+    border-radius: 4px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detail-table th,
+.detail-table td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.detail-table th {
+    background: #e9ecef;
+}
+
+.toggle-detail {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.toggle-detail:hover {
+    color: #0056b3;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+}
+
+.export-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.detail-row {
+    background: #f8f9fa !important;
+}
+
+.detail-row td {
+    padding: 0 !important;
+    border-top: none !important;
+}
+
+.detail-kehadiran {
+    display: none;
+    background: #f8f9fa;
+    border-radius: 4px;
+    padding: 1rem;
+    margin: 0;
+    border: 1px solid #dee2e6;
+}
+
+/* Pastikan row detail memiliki background berbeda */
+tr.detail-row {
+    background-color: #f8f9fa !important;
+}
